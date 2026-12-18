@@ -1,0 +1,63 @@
+SYNTHETIC DOCUMENT - fictional policy created for the RetentionIQ project
+
+DISCOUNT APPROVAL POLICY
+Policy ID: DIS-001
+Version: 4.1
+Effective date: 2026-11-01
+Next review: 2027-05-01
+Owner: Chief Financial Officer (CFO)
+Classification: Confidential
+Related: RET-001, ESC-001, SEC-001, INC-001
+
+1. PURPOSE AND SCOPE
+This policy controls discounts, service credits and free months offered to
+retain existing customers.
+
+2. PRINCIPLES
+2.1 Resolve the root cause before discounting.
+2.2 A discount is tied to a renewal commitment of at least 12 months.
+2.3 Discounts are temporary and do not carry into later terms automatically.
+
+3. APPROVAL RULES
+Percentage is the total discount against the current annual price.
+
+    Total discount          Approver
+    Up to 5%                CS Manager
+    Above 5% up to 10%      Director, Customer Success
+    Above 10% up to 20%     VP CS and Finance Business Partner
+    Above 20% up to 30%     CRO and CFO
+    Above 30%               Not permitted
+
+Overrides, applied in addition to the table (the higher authority wins):
+    - ARR of 500,000 or more: any discount needs at least VP CS
+    - Multi-year commitment of 36 months or more: CFO informed
+    - Free months are converted to their percentage equivalent
+    - Service credits for an incident follow INC-001 section 5 and count toward
+      the 30% ceiling
+
+4. ELIGIBILITY
+All conditions must hold:
+    - A documented retention plan exists (RET-001)
+    - Risk tier is High or Medium, or the customer has a written competing offer
+    - Payment is not more than 60 days late
+    - No other retention discount was granted in the previous 12 months
+Low risk accounts are not eligible for retention discounts.
+
+5. BUSINESS PROCEDURE
+5.1 The CSM submits: customer ID, ARR, renewal date, discount percentage and
+    value, term, root cause, actions already tried and the expected outcome.
+5.2 Approvers decide within 3 business days, or 1 business day when renewal is
+    30 or fewer days away.
+5.3 No discount is mentioned to the customer before written approval.
+5.4 An approved offer expires after 30 days.
+5.5 Finance records the discount and reviews retention outcomes quarterly.
+
+6. ESCALATION THRESHOLDS
+    - No decision within the time in 5.2: go to the next approver level
+    - Request above 30%: reject; the CRO may review the account under ESC-001
+    - Offer made without approval: report to Finance and the Director of CS
+      within 1 business day
+
+7. AUTOMATED SYSTEMS
+AI agents and models may draft a discount request. They must not approve it,
+communicate it to a customer or apply it to billing.

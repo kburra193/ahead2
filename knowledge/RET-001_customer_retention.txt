@@ -1,0 +1,80 @@
+SYNTHETIC DOCUMENT - fictional policy created for the RetentionIQ project
+
+CUSTOMER RETENTION POLICY
+Policy ID: RET-001
+Version: 3.2
+Effective date: 2026-10-01
+Next review: 2027-10-01
+Owner: Vice President, Customer Success (VP CS)
+Classification: Internal
+Related: ESC-001, DIS-001, SEC-001, INC-001
+
+1. PURPOSE AND SCOPE
+This policy defines how customer churn risk is identified, assigned and acted
+on. It applies to every paying customer in all segments and regions.
+
+2. DEFINITIONS
+2.1 Churn: cancellation or non-renewal of all paid subscriptions.
+2.2 Observation date: the date on which a customer's signals are measured.
+2.3 Churn probability: the model estimate that the customer will churn within
+    90 days after the observation date.
+2.4 ARR: annual recurring revenue in US dollars.
+2.5 CSM: the Customer Success Manager accountable for the account.
+
+3. RISK TIERS
+    High     probability 0.60 or above
+    Medium   probability 0.30 to below 0.60
+    Low      probability below 0.30
+
+4. WARNING SIGNALS
+Any of the following is a warning signal, whatever the model probability:
+    S1  Product usage rate below 0.35
+    S2  Usage trend over 90 days of -0.20 or worse (a fall of 20% or more)
+    S3  Two or more critical support tickets in 90 days
+    S4  CSAT below 3.0 (scale 1 to 5)
+    S5  NPS below 0 (scale -100 to 100)
+    S6  Payment more than 30 days late
+Three or more signals raise the account by one risk tier.
+A High or Medium account with 90 or fewer days until renewal is "renewal
+critical" and takes priority in every work queue.
+
+5. BUSINESS PROCEDURE
+5.1 Response times, counted from the date the tier is assigned:
+    High     CSM contacts the customer within 2 business days and files a
+             retention plan within 5 business days.
+    Medium   CSM contacts the customer within 10 business days.
+    Low      Standard engagement cadence.
+5.2 A retention plan records: the signals present, the likely root cause,
+    actions with owners and due dates, the renewal date, and success measures.
+5.3 Standard plays, matched to the root cause:
+    Low or falling usage    adoption workshop and enablement plan
+    Critical tickets        support escalation under ESC-001 and INC-001
+    Low CSAT or NPS         executive listening session
+    Late payment            billing review with Finance before commercial talks
+    Price objection         value review first, then DIS-001 if still needed
+5.4 The CSM reviews open High plans weekly and Medium plans every 30 days.
+5.5 A plan closes when the customer renews, or when the account has been Low
+    risk for 60 consecutive days. Every closure records the outcome.
+
+6. APPROVAL RULES
+    Retention plan, SMB and Mid-Market          CS Manager
+    Retention plan, Enterprise                  Director, Customer Success
+    Any plan with ARR of 500,000 or more        VP CS
+    Non-commercial concession (training, services) up to 10,000 value
+                                                Director, Customer Success
+    Non-commercial concession above 10,000      VP CS
+    Discounts, credits and free months          see DIS-001
+
+7. ESCALATION THRESHOLDS
+Escalate under ESC-001 when any of these applies:
+    - High risk and ARR of 100,000 or more
+    - High risk and renewal within 90 days
+    - A High plan is overdue by more than 2 business days
+    - The customer states in writing an intent to cancel
+
+8. USE OF MODEL AND AI AGENT OUTPUT
+8.1 Model scores and agent recommendations support human decisions. They do not
+    approve discounts, change contracts or send customer communications
+    without review by the accountable person.
+8.2 Every recommendation must cite the signals and policy sections it relies on.
+8.3 Data handling follows SEC-001.

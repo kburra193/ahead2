@@ -1,0 +1,61 @@
+SYNTHETIC DOCUMENT - fictional policy created for the RetentionIQ project
+
+DATA PRIVACY AND SECURITY POLICY
+Policy ID: SEC-001
+Version: 5.0
+Effective date: 2026-07-01
+Next review: 2027-07-01
+Owner: Data Protection Officer (DPO) and Chief Information Security Officer (CISO)
+Classification: Internal
+Related: RET-001, ESC-001, DIS-001, INC-001
+
+1. PURPOSE AND SCOPE
+This policy governs customer data used for churn prediction, analytics and AI
+assisted retention work.
+
+2. DATA CLASSIFICATION
+    Public         published material
+    Internal       policies and aggregate metrics
+    Confidential   customer ID with ARR, usage, tickets, scores and discounts
+    Restricted     personal data, credentials, payment card or bank data
+
+3. PERMITTED USE
+3.1 Use only the fields needed for the stated purpose.
+3.2 Churn models use account-level business data. They must not use personal
+    data or protected characteristics.
+3.3 Restricted data must never enter a model training set, a prompt, a log or
+    a retrieval index.
+3.4 Confidential data must not be sent to an external AI or analytics service
+    unless the DPO and CISO have approved that service.
+
+4. ACCESS AND APPROVAL RULES
+    CSM access to assigned accounts             CS Manager
+    Segment or region wide access               Director, Customer Success
+    Full dataset export                         Data owner and DPO
+    New external processor or AI service        DPO and CISO
+    Exception to this policy, maximum 90 days   CISO
+Access is reviewed every quarter and removed within 1 business day when a role
+ends.
+
+5. RETENTION AND PROTECTION
+    Scores and agent recommendations    24 months
+    Training snapshots                  36 months
+    Access and decision logs            12 months
+Confidential data is encrypted in transit and at rest. Secrets are kept in
+environment variables or a secrets manager, never in source control.
+
+6. PROCEDURE FOR AI AND MODEL USE
+6.1 Record each model version, training data range and approval.
+6.2 A person reviews any recommendation before it affects a customer.
+6.3 Keep a log of inputs, outputs and the approving person.
+6.4 Review model performance and bias across segments and regions quarterly.
+
+7. ESCALATION THRESHOLDS
+    - Suspected exposure of Confidential or Restricted data: report to the
+      security team within 1 hour of discovery
+    - Confirmed personal data breach: DPO leads; notify regulators within 72
+      hours where the law requires it
+    - Confidential data sent to an unapproved service: treat as SEV2 or higher
+      under INC-001
+    - Affected customers are notified as contracts and law require; ESC-001
+      Level 4 applies to a confirmed breach

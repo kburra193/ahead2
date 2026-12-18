@@ -1,0 +1,68 @@
+SYNTHETIC DOCUMENT - fictional policy created for the RetentionIQ project
+
+CUSTOMER ESCALATION POLICY
+Policy ID: ESC-001
+Version: 2.4
+Effective date: 2026-09-01
+Next review: 2027-09-01
+Owner: Director, Customer Success
+Classification: Internal
+Related: RET-001, DIS-001, SEC-001, INC-001
+
+1. PURPOSE AND SCOPE
+This policy defines when and how a customer risk moves to higher authority.
+
+2. ESCALATION LEVELS AND THRESHOLDS
+Level 1 - CS Manager
+    Any one of:
+    - High risk account (RET-001 section 3)
+    - CSAT below 3.0
+    - Two or more critical tickets in 90 days
+    - Payment more than 30 days late
+    Acknowledge within 1 business day.
+
+Level 2 - Director, Customer Success
+    Any one of:
+    - High risk and ARR of 100,000 or more
+    - High risk and 90 or fewer days until renewal
+    - A Level 1 escalation unresolved after 5 business days
+    - Payment more than 60 days late
+    Acknowledge within 1 business day.
+
+Level 3 - VP Customer Success, informing the Chief Revenue Officer (CRO)
+    Any one of:
+    - High risk and ARR of 500,000 or more
+    - Written notice of intent to cancel, ARR of 100,000 or more
+    - A Level 2 escalation unresolved after 10 business days
+    Acknowledge within 4 business hours.
+
+Level 4 - Executive team
+    Any one of:
+    - ARR of 1,000,000 or more with written notice of intent to cancel
+    - A confirmed personal data breach affecting the customer (SEC-001)
+    Acknowledge within 2 hours.
+
+When several thresholds apply, use the highest level.
+
+3. BUSINESS PROCEDURE
+3.1 The CSM opens an escalation record with: customer ID, segment, ARR, renewal
+    date, risk tier, triggering threshold, history and the decision requested.
+3.2 The level owner acknowledges within the time above and names one owner.
+3.3 The owner issues an action plan within 2 business days.
+3.4 The customer receives an update at least every 3 business days at Levels 2
+    and 3, and daily at Level 4.
+3.5 An escalation closes when actions are complete and the triggering condition
+    no longer applies, or the level owner records an accepted outcome.
+3.6 Technical incidents run in parallel under INC-001.
+
+4. APPROVAL RULES
+    Close Level 1                                   CS Manager
+    Close Level 2                                   Director, Customer Success
+    Close Level 3                                   VP CS
+    Close Level 4                                   VP CS and CRO
+    Downgrade an escalation by one level            owner of the current level
+Commercial offers made during an escalation still require DIS-001 approval.
+Escalation does not by itself grant spending or discount authority.
+
+5. MISSED DEADLINES
+An escalation not acknowledged in time moves automatically to the next level.

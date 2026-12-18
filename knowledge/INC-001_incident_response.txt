@@ -1,0 +1,53 @@
+SYNTHETIC DOCUMENT - fictional policy created for the RetentionIQ project
+
+INCIDENT RESPONSE POLICY
+Policy ID: INC-001
+Version: 2.7
+Effective date: 2026-08-15
+Next review: 2027-08-15
+Owner: Head of Support Operations
+Classification: Internal
+Related: RET-001, ESC-001, DIS-001, SEC-001
+
+1. PURPOSE AND SCOPE
+This policy covers service incidents and critical support tickets that affect
+customers.
+
+2. SEVERITY LEVELS
+    SEV1  Full outage, data loss or confirmed breach
+    SEV2  Major function unavailable with no workaround
+    SEV3  Degraded function with a workaround
+    SEV4  Minor defect or question
+A "critical ticket" is a ticket raised at SEV1 or SEV2.
+
+3. RESPONSE TARGETS
+    Severity  First response   Customer updates    Target resolution
+    SEV1      15 minutes       every 60 minutes    4 hours
+    SEV2      1 hour           every 4 hours       1 business day
+    SEV3      8 business hours every 3 days        10 business days
+    SEV4      2 business days  on change           next release
+
+4. BUSINESS PROCEDURE
+4.1 Support records the ticket, assigns severity and pages the on-call engineer
+    for SEV1 and SEV2.
+4.2 An incident commander is named for every SEV1.
+4.3 The CSM is informed of every critical ticket and owns customer relations.
+4.4 After resolution, SEV1 and SEV2 require a written root cause analysis within
+    5 business days.
+4.5 Corrective actions have an owner and a due date and are tracked to closure.
+
+5. SERVICE CREDITS AND APPROVAL RULES
+    Severity reclassification downward          Support Manager
+    Credit up to 5% of annual fee               Director, Customer Success
+    Credit above 5% up to 15%                   VP CS and Finance
+    Credit above 15%                            CRO and CFO
+    Publishing a root cause analysis externally Head of Support Operations
+Credits count toward the DIS-001 ceiling of 30%.
+
+6. ESCALATION THRESHOLDS
+    - SEV1: notify VP CS and CISO immediately
+    - SEV2 unresolved after 1 business day: notify Director, Customer Success
+    - Two or more critical tickets for one customer in 90 days: ESC-001 Level 1
+      and a RET-001 account review
+    - Four or more critical tickets in 90 days: ESC-001 Level 2
+    - Any suspected data exposure: follow SEC-001 section 7
