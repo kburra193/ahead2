@@ -1,0 +1,11 @@
+{
+  "method": "maximize_f1_on_validation",
+  "threshold": 0.3097,
+  "validation_f1": 0.584,
+  "validation_precision": 0.5526,
+  "validation_recall": 0.6193,
+  "risk_bands": {
+    "high": 0.7,
+    "medium": 0.3
+  }
+}

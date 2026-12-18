@@ -1,0 +1,25 @@
+{
+  "model_version": "churn-xgboost-v1.0.0-24447c48",
+  "model_name": "xgboost",
+  "model_label": "XGBoost",
+  "trained_at_utc": "2026-12-18T02:22:04Z",
+  "training_data_sha256": "24447c48e84d9753d1f509110b1eeb889c0a216bd7c3064e614619ae2e04b1ca",
+  "training_rows": 4909,
+  "target": "Churned: churn within 90 days of ObservationDate",
+  "selection_metric": "validation PR-AUC (ROC-AUC tie-break)",
+  "threshold_file": "threshold.json",
+  "risk_bands": {
+    "high": 0.7,
+    "medium": 0.3
+  },
+  "random_state": 42,
+  "libraries": {
+    "python": "3.12.10",
+    "scikit-learn": "1.10.0",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "joblib": "1.6.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}

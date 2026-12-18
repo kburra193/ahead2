@@ -12,6 +12,9 @@ data/raw/*.csv
 data/predictions/*
 !data/predictions/.gitkeep
 
+# Model binaries are rebuilt with scripts/train_model.py (metadata JSON is committed)
+models/*.joblib
+
 node_modules/
 .DS_Store
 Thumbs.db

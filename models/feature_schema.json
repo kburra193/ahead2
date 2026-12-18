@@ -1,0 +1,147 @@
+{
+  "numeric": {
+    "TenureMonths": {
+      "min_seen": 1.0,
+      "max_seen": 144.0,
+      "allowed_range": [
+        0,
+        600
+      ],
+      "log_transformed": false
+    },
+    "AnnualRecurringRevenue": {
+      "min_seen": 4419.12,
+      "max_seen": 2220192.61,
+      "allowed_range": [
+        0,
+        1000000000.0
+      ],
+      "log_transformed": true
+    },
+    "ProductUsageRate": {
+      "min_seen": 0.0474,
+      "max_seen": 0.98,
+      "allowed_range": [
+        0,
+        1
+      ],
+      "log_transformed": false
+    },
+    "ActiveUsers": {
+      "min_seen": 1.0,
+      "max_seen": 1236.0,
+      "allowed_range": [
+        0,
+        10000000.0
+      ],
+      "log_transformed": true
+    },
+    "SupportTickets90Days": {
+      "min_seen": 0.0,
+      "max_seen": 28.0,
+      "allowed_range": [
+        0,
+        10000
+      ],
+      "log_transformed": false
+    },
+    "CriticalTickets": {
+      "min_seen": 0.0,
+      "max_seen": 9.0,
+      "allowed_range": [
+        0,
+        10000
+      ],
+      "log_transformed": false
+    },
+    "CSAT": {
+      "min_seen": 1.8,
+      "max_seen": 5.0,
+      "allowed_range": [
+        1,
+        5
+      ],
+      "log_transformed": false
+    },
+    "NPS": {
+      "min_seen": -100.0,
+      "max_seen": 100.0,
+      "allowed_range": [
+        -100,
+        100
+      ],
+      "log_transformed": false
+    },
+    "PaymentDelayDays": {
+      "min_seen": 0.0,
+      "max_seen": 120.0,
+      "allowed_range": [
+        0,
+        3650
+      ],
+      "log_transformed": false
+    },
+    "DaysUntilRenewal": {
+      "min_seen": 1.0,
+      "max_seen": 365.0,
+      "allowed_range": [
+        0,
+        3650
+      ],
+      "log_transformed": false
+    },
+    "UsageTrend90Days": {
+      "min_seen": -0.5193,
+      "max_seen": 0.5412,
+      "allowed_range": [
+        -1,
+        10
+      ],
+      "log_transformed": false
+    }
+  },
+  "categorical": {
+    "Industry": [
+      "Education",
+      "Financial Services",
+      "Healthcare",
+      "Manufacturing",
+      "Professional Services",
+      "Retail",
+      "Technology"
+    ],
+    "Segment": [
+      "Enterprise",
+      "Mid-Market",
+      "SMB"
+    ],
+    "Region": [
+      "APAC",
+      "EMEA",
+      "LATAM",
+      "North America"
+    ]
+  },
+  "feature_order": [
+    "TenureMonths",
+    "AnnualRecurringRevenue",
+    "ProductUsageRate",
+    "ActiveUsers",
+    "SupportTickets90Days",
+    "CriticalTickets",
+    "CSAT",
+    "NPS",
+    "PaymentDelayDays",
+    "DaysUntilRenewal",
+    "UsageTrend90Days",
+    "Industry",
+    "Segment",
+    "Region"
+  ],
+  "excluded_columns": [
+    "CustomerID",
+    "ObservationDate",
+    "Churned"
+  ],
+  "excluded_reason": "Identifiers and raw dates are not generalizable; the target is the label."
+}
